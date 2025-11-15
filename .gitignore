@@ -1,0 +1,33 @@
+# IDE files
+.idea/
+.DS_Store
+*.iml
+
+# Draft files
+draft.txt
+
+# Gradle files
+.gradle/
+build/
+local.properties
+
+# Log files
+*.log
+
+# Android build files
+*/build/
+captures/
+.externalNativeBuild/
+.cxx/
+
+# Generated files
+bin/
+gen/
+out/
+
+# Misc
+.env
+.env.local
+.env.development.local
+.env.test.local
+.env.production.local
