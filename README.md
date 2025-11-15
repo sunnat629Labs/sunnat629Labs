@@ -5,7 +5,7 @@
 ### Learn. Build. Connect. Grow.
 
 📍 **Location:** Bangladesh  
-🌐 **Website:** [sunnat629labs.com](https://sunnat629labs.com)  
+🌐 **Website:** [sunnat629labs.com](https://www.sunnat629labs.com/)  
 📆 **Est. 2020** • Empowering 2,500+ Developers
 
 ---
@@ -111,9 +111,8 @@ A sister community empowering Bangladeshi women to gain confidence, skills, and 
 ## Connect With Us
 
 - **GitHub:** [sunnat629](https://github.com/sunnat629)
-- **LinkedIn:** [Sunnat629 Labs](https://www.linkedin.com/company/sunnat629labs)
-- **Twitter:** [@sunnat629labs](https://twitter.com/sunnat629labs)
-- **Medium:** [Sunnat629 Labs](https://medium.com/@sunnat629labs)
+- **LinkedIn:** [Sunnat629 Labs](https://www.linkedin.com/company/sunnat629-labs)
+- **Facebook:** [Sunnat629 Labs](https://www.facebook.com/sunnat629.labs)
 
 ---
 
@@ -124,7 +123,7 @@ A sister community empowering Bangladeshi women to gain confidence, skills, and 
 **Founder**  
 Sr. Software Engineer | Tech Speaker | Community Leader | Author
 
-[LinkedIn](https://www.linkedin.com/in/sunnat629) | [Twitter](https://twitter.com/sunnat629) | [Personal Website](https://sunnat629.dev)
+[GitHub](https://github.com/sunnat629) | [LinkedIn](https://www.linkedin.com/in/sunnat629) | [Personal Website](https://sunnat629.dev)
 
 ---
 
