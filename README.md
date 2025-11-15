@@ -90,13 +90,38 @@ A sister community empowering Bangladeshi women to gain confidence, skills, and 
 
 ---
 
-## Technical Focus Areas
+## Technical Expertise & Resources
 
-- **Languages:** [Kotlin](https://kotlinlang.org/), [Java](https://www.java.com/), [Swift](https://swift.org/), [Dart](https://dart.dev/)
-- **Platforms:** [Android](https://developer.android.com/), [iOS](https://developer.apple.com/), [Flutter](https://flutter.dev/), [Kotlin Multiplatform](https://kotlinlang.org/docs/multiplatform.html)
-- **UI Frameworks:** [Jetpack Compose](https://developer.android.com/jetpack/compose), [SwiftUI](https://developer.apple.com/xcode/swiftui/), [Material Design](https://material.io/)
-- **Architecture:** MVVM, Clean Architecture, MVI
-- **AI & ML:** [TensorFlow](https://www.tensorflow.org/), [PyTorch](https://pytorch.org/), [ML Kit](https://developers.google.com/ml-kit)
+At Sunnat629 Labs, our community offers expertise across multiple domains and technologies:
+
+### Mobile Development
+
+- **Android:** [Kotlin](https://kotlinlang.org/) & [Java](https://www.java.com/)
+  development, [Jetpack Compose](https://developer.android.com/jetpack/compose), Material Design
+- **iOS:** [Swift](https://swift.org/) & [SwiftUI](https://developer.apple.com/xcode/swiftui/) development
+- **Cross-Platform:
+  ** [Flutter](https://flutter.dev/) & [Kotlin Multiplatform](https://kotlinlang.org/docs/multiplatform.html)
+
+### Architecture & Best Practices
+
+- Modern architecture patterns (MVVM, MVI, Clean Architecture)
+- Dependency injection & modularization
+- Testing strategies & TDD
+- CI/CD & DevOps for mobile
+
+### Emerging Technologies
+
+- **AI & ML:
+  ** [TensorFlow](https://www.tensorflow.org/), [PyTorch](https://pytorch.org/), [ML Kit](https://developers.google.com/ml-kit)
+- **AR/VR:** Mobile AR experiences & immersive applications
+- **IoT:** Connected device integration & smart solutions
+
+### Learning Resources
+
+- Comprehensive workshops & bootcamps
+- Hands-on code labs & project templates
+- Technical mentorship & career guidance
+- Conference talks & industry best practices
 
 ---
 
